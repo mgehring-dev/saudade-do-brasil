@@ -1,0 +1,5 @@
+Bem vindo!
+
+#1 Novo jogo
+#2 Carregar jogo 
+#3 Exibir creditos

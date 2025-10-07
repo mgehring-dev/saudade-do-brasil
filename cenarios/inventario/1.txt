@@ -1,0 +1,6 @@
+Habilidade.......: 6
+Energia..........: 12
+Sorte............: 6
+
+#1 Voltar
+#2 Continuar
